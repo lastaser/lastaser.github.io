@@ -2329,3 +2329,66 @@ footer {
         gap: 0.6rem;
     }
 }
+
+/* =========================================== /
+/ ПЕРЕКЛЮЧАТЕЛЬ ЯЗЫКА (RU / EN) /
+/ =========================================== */
+.lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-left: 0.5rem;
+    padding: 0.3rem 0.7rem;
+    background-color: rgba(255, 255, 255, 0.12); /* полупрозрачный, в тон шапки */
+    border: 1.5px solid var(--primary-dark);     /* синий овал */
+    border-radius: 50px;
+    box-shadow: 0 2px 6px rgba(13, 71, 161, 0.25);
+    transition: var(--transition);
+}
+
+.lang-switcher:hover {
+    border-color: var(--primary);
+    box-shadow: 0 4px 10px rgba(26, 115, 232, 0.35);
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.75);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    transition: var(--transition);
+    line-height: 1;
+}
+
+.lang-btn:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Активный язык — белый текст + синяя подложка */
+.lang-btn.active {
+    color: #fff;
+    background-color: var(--primary-dark);
+    text-decoration: none;
+}
+
+.lang-sep {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.8rem;
+    line-height: 1;
+    user-select: none;
+}
+
+/* Мобильная адаптивность переключателя */
+@media (max-width: 768px) {
+    .lang-switcher {
+        margin: 0.5rem 0 0 0;
+        align-self: center;
+    }
+}
