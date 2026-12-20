@@ -3,25 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Услуги - Постпроцессоры ЧПУ, Программы для ЧПУ, 3D моделирование | DBTools</title>
-    
-    <meta name="description" content="Разработка постпроцессоров для станков ЧПУ (Fanuc, Siemens, Heidenhain). Программирование в Siemens NX CAM, SolidWorks. 3D моделирование деталей и оснастки.">
-    <meta name="keywords" content="постпроцессор ЧПУ, программирование ЧПУ, Siemens NX CAM, SolidWorks, 3D моделирование, постпроцессор Fanuc, постпроцессор Siemens">
-    
-    <!-- Schema.org разметка -->
+    <title data-en="Postprocessors for CNC Machines (Fanuc, HNC, Heidenhain) | DBTools">Постпроцессоры для станков ЧПУ (Fanuc, HNC, Heidenhain) | DBTools</title>
+
+    <meta name="description" content="Готовые проверенные постпроцессоры для станков ЧПУ: Fanuc (3 и 5 осей), китайские HNC на базе Fanuc, Heidenhain в режиме ISO. Разработаны и проверены на реальном производстве. Возможны незначительные доработки.">
+    <meta name="keywords" content="постпроцессор Fanuc, постпроцессор HNC, постпроцессор Heidenhain, готовые постпроцессоры ЧПУ, постпроцессор 3 оси, постпроцессор 5 осей, Siemens NX постпроцессор">
+
+    <!-- Schema.org -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "DBTools - Программа учета инструмента",
+        "name": "DBTools - Postprocessors for CNC",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows",
-        "description": "Программа учета режущего инструмента на производстве. Система учета инструмента.",
+        "description": "Ready-made postprocessors for CNC machines: Fanuc, HNC, Heidenhain.",
         "offers": [
             {
                 "@type": "Offer",
-                "name": "Бессрочная лицензия", 
-                "price": "20000",
+                "name": "Postprocessor",
                 "priceCurrency": "RUB"
             }
         ],
@@ -33,18 +32,10 @@
     }
     </script>
     
-    <!-- Font Awesome Icons -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="css/all.min.css">
-	<!-- Предзагружаем критически важные шрифты -->
-	<link rel="preload" href="fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/roboto-condensed-400.woff2" as="font" type="font/woff2" crossorigin>
-    <!-- Основные стили -->
-    <link rel="stylesheet" href="css/styles.css">
-    <!--
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
-    -->
+    <link rel="stylesheet" href="css/style.css">
+
     <!-- Яндекс.Метрика -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){
@@ -58,527 +49,424 @@
     <noscript><div><img src="https://mc.yandex.ru/watch/105734714" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 </head>
 <body>
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <div class="logo-icon"><i class="fas fa-tools"></i></div>
-                <div>
-                    <div class="logo-text">DBTools</div>
-                    <div class="logo-subtitle">Учет инструмента</div>
-                </div>
-            </div>
-            
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <i class="fas fa-bars"></i>
-            </button>
-            
-            <nav class="nav-links" id="navLinks">
-                <a href="index.html">Главная</a>
-                <a href="services.html" class="active">Услуги</a>                
-                <a href="blog.html">Блог</a>
-            </nav>
-        </div>
-    </header>
 
- <!-- ГЛАВНЫЙ БАННЕР (HERO) -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h1>Постпроцессоры</h1>
-                <h1>Программы ЧПУ</h1>
-                <h1>3D Моделирование</h1>
-                <p><strong>Постпроцессоры</strong> под Siemens NX, <strong>создание программ обработки деталей в Siemens NX CAM</strong>, <strong>3D моделирование</strong> в SolidWorks и Siemens NX.</p>
-                <!-- Блок с 4 кнопками (Новый порядок, Светлый стиль) -->
-                <div class="hero-services-grid">
-                    <!-- 1. Учет инструмента -->
-                    <a href="#features" class="hero-service-item">
-                        <div class="hero-service-icon">
-                            <i class="fas fa-database"></i>
-                        </div>
-                        <div class="hero-service-text">
-                            <h4>Уче т инструмента</h4>
-                            <p>DBTools</p>
-                        </div>
-                    </a>
-                    
-                    <!-- 2. Постпроцессоры -->
-                    <a href="services.html#postprocessors" class="hero-service-item">
-                        <div class="hero-service-icon">
-                            <i class="fas fa-gears"></i>
-                        </div>
-                        <div class="hero-service-text">
-                            <h4>Постпроцессоры</h4>
-                            <p>3, 4, 5 осей</p>
-                        </div>
-                    </a>
-                    
-                    <!-- 3. Программы ЧПУ -->
-                    <a href="services.html#cnc-programs" class="hero-service-item">
-                        <div class="hero-service-icon">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <div class="hero-service-text">
-                            <h4>Программы ЧПУ</h4>
-                            <p>Siemens NX CAM</p>
-                        </div>
-                    </a>
-                    
-                    <!-- 4. 3D Моделирование -->
-                    <a href="services.html#3d-modeling" class="hero-service-item">
-                        <div class="hero-service-icon">
-                            <i class="fas fa-shapes"></i>
-                        </div>
-                        <div class="hero-service-text">
-                            <h4>3D Моделирование</h4>
-                            <p>NX, SolidWorks</p>
-                        </div>
-                    </a>
-                </div>
+<!-- ==================== HEADER ==================== -->
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-icon"><span></span><span></span><span></span></div>
+            <div class="logo-text">DB<span>Tools</span></div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-en="Home">Главная</a></li>
+                <li><a href="services.html" class="active" data-en="Postprocessors">Постпроцессоры</a></li>
+                <li><a href="blog.html" data-en="Blog">Блог</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="lang-switch">
+                <a href="#" class="active" data-lang="ru">RU</a>
+                <a href="#" data-lang="en">EN</a>
             </div>
-            
-            <div class="hero-image">
-                <img src="images/logo-cnc.jpg" alt="Интерфейс DBTools">
-            </div>
+            <div class="header-slogan" data-en="Tools. Inventory. Productivity.">Tools. Inventory. Productivity.</div>
         </div>
-    </section>	
+    </div>
+</header>
 
-    <!-- Секция: Что предлагаю (светлый фон - как продолжение) -->
-    <section class="section" id="services-offer">
-        <div class="container">
-            <h2 class="section-title">Что ещё я предлагаю</h2>
-            <p class="section-subtitle">Комплекс услуг связанных с работой со станками с ЧПУ</p>
-            
-            <div class="services-page-grid">
-                <div class="services-page-card" id="postprocessors">
-                    <div class="service-icon"><i class="fas fa-gears"></i></div>
-                    <h3>Постпроцессоры</h3>
-                    <p>Доработка имеющихся у меня пост процессоров под ваши станки.</p>
-                    <ul class="service-list">
-                        <li>Fanuc</li>
-                        <li>FMS</li>
-                        <li>Heidenhain</li>
-                        <li>HNC и другие стойки</li>
-                    </ul>
-                </div>
-                
-                <div class="services-page-card" id="cnc-programs">
-                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
-                    <h3>Программы ЧПУ</h3>
-                    <p>Написание управляющих программ в Siemens NX CAM</p>
-                    <ul class="service-list">
-                        <li>Фрезерная обработка</li>
-                        <li>3, 4, 5 координат</li>
-                    </ul>
-                </div>
-                
-                <div class="services-page-card" id="3d-modeling">
-                    <div class="service-icon"><i class="fas fa-shapes"></i></div>
-                    <h3>3D моделирование</h3>
-                    <p>Проектирование деталей и оснастки</p>
-                    <ul class="service-list">
-                        <li>Siemens NX</li>
-                        <li>SolidWorks</li>
-                        <li>Подготовка чертежей</li>
-                        <li>Реверс-инжиниринг</li>
-                    </ul>
-                </div>
-            </div>
+<!-- ==================== ПРИМЕР КОДА + РАСШИФРОВКА ==================== -->
+<section class="section" id="code-example">
+    <div class="container">
+        <h1 class="page-title">Постпроцессоры для Siemens NX</h1>
+        <h2 class="section-title" data-en="Example of Code Generated by the Postprocessor">Пример кода генерируемого постпроцессором</h2>
+        <p class="section-sub" data-en="What the Siemens NX postprocessor outputs and what each parameter means.">Что выдаёт постпроцессор под Siemens NX и что означает каждый параметр.</p>
+
+        <div class="code-block">
+            <pre><code>%
+O01112 (9-A-7755.01.00.046_CAM)
+(D:\Rabota\0_Raznoe\MehZavod\9-A-7755.01.00.046\9-A-7755.01.00.046_CAM.prt)
+(NA IZNOS &lt;- SISTEMA KORREKCII INSTRUMENTA)
+(Data: 12.11.2025 10:50:40)
+(Machine: IMU_5X_400 | PostVer: 01.01.2026 | Creator: Lazitskiy S.S.)
+(Machine Time: 00:52 | 52 min)
+(G54 - Zmin=-12.5 Zmax=150. Xmin=-118.059 Xmax=117.397 Ymin=-116.168 Ymax=117.401)
+(========== TOOL LIST START ==========)
+(T1 FRD20RL60 S2_FRD20_G7-4FS-2000-M D=20 FL=45 RL=60 L=100 z=4 ER32-70-50 Out=60 TCut=7)
+(T2 FRD16 S2_FRD16_G7-3FS-1600-M D=16 FL=45 L=100 z=3 ER32-70-50 Out=55 TCut=5)
+(T3 FRD16 S2_FRD16_G7-3FS-1600-L D=16 FL=65 L=150 z=3 ER32-70-50 Out=110 TCut=2)
+(T4 FRD10RL60 S2_FRD10_G7-3FS-1000-L D=10 FL=45 RL=60 L=100 z=3 ER32-70-50 Out=60 TCut=8)
+(T5 FRD8RL60 S2_FRD8_G7-3FS-A60-0800-L D=8 FL=12 RL=60 L=100 z=3 ER32-70-50 Out=65 TCut=1)
+(T6 FRD5 S2_FRD5_G7-3FS-0500-M D=5 FL=13 AL=15 L=50 z=3 ER16-100-28 Out=25 TCut=0)
+(T7 FRD1.5 S2_FRD1.5_G1-2FS-0150-S_GRAVER D=1.5 FL=4 AL=6 L=50 z=3 ER32-70-50 Out=20 TCut=0)
+(T8 T-FRD10.5 S2_T-FRD10.5_ML06210E01 D=10.5 FL=2 L=50 ND=6 z=8 ER32-70-50 Out=30 TCut=5)
+(T9 FaskD8V60 S2_FASKD8_G8-4CH60-0800-M D=8 FL=8 L=58 B=30grad C=6.9 z=4 ER32-70-50 Out=33 TCut=0)
+(T10 FaskD10V90 S2_CNFD10_G8-2CH90-1000-M30 D=10 FL=22 L=72 B=45grad C=5 z=2 ER16-100-28 Out=52 TCut=4)
+(T11 CND6V90 S2_CND6_D5-90A-0600 D=6 L=66 PA=90grad ER16-100-28 Out=36 TCut=0)
+(T12 SVD18 S2_SVD18.0_D1-5A-1800 D=18 FL=71 AL=95 L=143 PA=140grad ER32-70-50 Out=99 TCut=1)
+(T13 SVD4.3 S2_SVD4.3_D1-5A-0430 D=4.3 FL=29 AL=38 L=74 PA=140grad ER16-100-28 Out=44 TCut=0)
+(T14 SVD3.3 S2_SVD3.3_D1-5A-0330 D=3.3 FL=23 AL=30 L=60 PA=140grad ER16-100-28 Out=44 TCut=0)
+(T15 SVD2.5 S2_SVD2.5_D10-5A-0250 D=2.5 FL=16 AL=17 L=45 PA=130grad ER16-100-28 Out=29 TCut=0)
+(T16 RezbFRD11.7 S2_REZB_M33X1 P=1 D=11.7 FL=12 L=70 ER32-70-50 Out=30 TCut=1)
+(T17 RezbFRD3.15 S2_REZB_M4.0X0.7_TM2-3M0.7-0315-M P=0.7 D=3.15 FL=2.1 AL=10 L=49.5 ER16M-100-22 Out=38 TCut=1)
+(T18 RezbFRD2.4 S2_REZB_M3.0X0.5_TM2-3M0.5-0240-M P=0.5 D=2.4 FL=1.5 AL=7.5 L=47 ER16-100-28 Out=22 TCut=1)
+(========== TOOL LIST END ==========)
+
+N1 G40 G17 G94 G90 G49 G80 G69
+
+N2 (Operation_1: U5M1_SVERL_D18_1_PR Zmin=61.891 Time=0)
+(T12 SVD18 S2_SVD18.0_D1-5A-1800 D=18 FL=71 AL=95 L=143 PA=140grad ER32-70-50 Out=99 TCut=0)
+M61 M63
+G00 G53 Z0. M05
+G00 G53 X0. Y-100. M09
+G00 G53 A0. C0.
+T12 M06
+G54
+G00 G53 Z0.
+G00 G53 X0. Y-100.
+G00 A-90. C0.0
+G43.4 H12
+G68.3 X0.0 Y0.0 Z0.0 I-90. J0.0 K0.0
+G53.1
+S1800 M03
+M08
+X0.0 Y-12.5
+Z150.
+G98 G83 K0.3 X0.0 Y-12.5 Z61.891 F180. R99.891 Q5.
+G80
+G69
+G49
+
+N3 (Operation_2: U5M1_B4_SVERL_D18_PR Zmin=0.224 Time=0)
+T12 M06
+G00 A-90. C0.0
+G43.4 H12
+G68.3 X0.0 Y0.0 Z0.0 I-90. J0.0 K0.0
+G53.1
+S1800 M03
+M08
+X-48.339 Y-42.705
+Z141.998
+G98 G81 X-48.339 Y-42.705 Z.224 F180. R25.5
+G80
+G69
+G49
+
+N4 (Operation_3: U5M1_SVERL_D18_1_PR_INSTANCE Zmin=61.9 Time=0)
+T12 M06
+...
+N5 (Operation_4: U5M1_B3_SVERL_D18_PR Zmin=0.2 Time=0)
+...
+N6 (Operation_5: U5M1_SVERL_D18_1_PR_INSTANCE_1 Zmin=61.9 Time=0)
+...
+N7 (Operation_6: U5M1_SVERL_D18_1_PR_INSTANCE_2 Zmin=61.9 Time=0)
+...
+N8 (Operation_7: U5M1_VIBORKA_1 Zmin=31.9 Time=2)
+...
+...
+N147 (Operation_146: U5M1_KROMKA_13_2 Zmin=92.8 Time=0)
+M61 M63
+G00 G53 Z0.
+G00 G53 X0. Y-100.
+T10 M06
+G00 A-90. C11.296
+G43.4 H10
+G68.3 X0.0 Y0.0 Z0.0 I-90. J0.0 K11.296
+G53.1
+S6000 M03
+M08
+X16.519 Y-2.332
+Z117.
+Z94.8
+G01 Z92.8 F1000.
+X11.605 Y-3.254
+G03 X8.399 Y-5.345 I.922 J-4.914
+Y-19.655 I10.459 J-7.155
+X11.605 Y-21.746 I4.127 J2.823
+G01 X16.519 Y-22.668
+Z94.8
+G00 Z117.
+G69
+G49
+M61 M63
+G00 G53 Z0. M05
+G00 G53 X-200. Y200. M09
+G00 G53 A0. C0.
+M30
+%
+
+(========== TOOL LIST START ==========)
+(T1 FRD20RL60 S2_FRD20_G7-4FS-2000-M D=20 FL=45 RL=60 L=100 z=4 ER32-70-50 Out=60 TCut=7)
+(T2 FRD16 S2_FRD16_G7-3FS-1600-M D=16 FL=45 L=100 z=3 ER32-70-50 Out=55 TCut=5)
+(T3 FRD16 S2_FRD16_G7-3FS-1600-L D=16 FL=65 L=150 z=3 ER32-70-50 Out=110 TCut=2)
+(T4 FRD10RL60 S2_FRD10_G7-3FS-1000-L D=10 FL=45 RL=60 L=100 z=3 ER32-70-50 Out=60 TCut=8)
+(T5 FRD8RL60 S2_FRD8_G7-3FS-A60-0800-L D=8 FL=12 RL=60 L=100 z=3 ER32-70-50 Out=65 TCut=1)
+(T6 FRD5 S2_FRD5_G7-3FS-0500-M D=5 FL=13 AL=15 L=50 z=3 ER16-100-28 Out=25 TCut=0)
+(T7 FRD1.5 S2_FRD1.5_G1-2FS-0150-S_GRAVER D=1.5 FL=4 AL=6 L=50 z=3 ER32-70-50 Out=20 TCut=0)
+(T8 T-FRD10.5 S2_T-FRD10.5_ML06210E01 D=10.5 FL=2 L=50 ND=6 z=8 ER32-70-50 Out=30 TCut=5)
+(T9 FaskD8V60 S2_FASKD8_G8-4CH60-0800-M D=8 FL=8 L=58 B=30grad C=6.9 z=4 ER32-70-50 Out=33 TCut=0)
+(T10 FaskD10V90 S2_CNFD10_G8-2CH90-1000-M30 D=10 FL=22 L=72 B=45grad C=5 z=2 ER16-100-28 Out=52 TCut=4)
+(T11 CND6V90 S2_CND6_D5-90A-0600 D=6 L=66 PA=90grad ER16-100-28 Out=36 TCut=0)
+(T12 SVD18 S2_SVD18.0_D1-5A-1800 D=18 FL=71 AL=95 L=143 PA=140grad ER32-70-50 Out=99 TCut=1)
+(T13 SVD4.3 S2_SVD4.3_D1-5A-0430 D=4.3 FL=29 AL=38 L=74 PA=140grad ER16-100-28 Out=44 TCut=0)
+(T14 SVD3.3 S2_SVD3.3_D1-5A-0330 D=3.3 FL=23 AL=30 L=60 PA=140grad ER16-100-28 Out=44 TCut=0)
+(T15 SVD2.5 S2_SVD2.5_D10-5A-0250 D=2.5 FL=16 AL=17 L=45 PA=130grad ER16-100-28 Out=29 TCut=0)
+(T16 RezbFRD11.7 S2_REZB_M33X1 P=1 D=11.7 FL=12 L=70 ER32-70-50 Out=30 TCut=1)
+(T17 RezbFRD3.15 S2_REZB_M4.0X0.7_TM2-3M0.7-0315-M P=0.7 D=3.15 FL=2.1 AL=10 L=49.5 ER16M-100-22 Out=38 TCut=1)
+(T18 RezbFRD2.4 S2_REZB_M3.0X0.5_TM2-3M0.5-0240-M P=0.5 D=2.4 FL=1.5 AL=7.5 L=47 ER16-100-28 Out=22 TCut=1)
+(========== TOOL LIST END ==========)
+
+(========== OPERATION LIST START ==========)
+(001. N2     U5M1_SVERL_D18_1_PR                MCS_5M1 Zmin=61.9  || T12 H12 D0  S2_SVD18.0_D1-5A-1800             Time=0)
+(002. N3     U5M1_B4_SVERL_D18_PR               MCS_5M1 Zmin=0.2   || T12 H12 D0  S2_SVD18.0_D1-5A-1800             Time=0)
+(003. N4     U5M1_SVERL_D18_1_PR_INSTANCE       MCS_5M1 Zmin=61.9  || T12 H12 D0  S2_SVD18.0_D1-5A-1800             Time=0)
+(004. N5     U5M1_B3_SVERL_D18_PR               MCS_5M1 Zmin=0.2   || T12 H12 D0  S2_SVD18.0_D1-5A-1800             Time=0)
+(005. N6     U5M1_SVERL_D18_1_PR_INSTANCE_1     MCS_5M1 Zmin=61.9  || T12 H12 D0  S2_SVD18.0_D1-5A-1800             Time=0)
+(006. N7     U5M1_SVERL_D18_1_PR_INSTANCE_2     MCS_5M1 Zmin=61.9  || T12 H12 D0  S2_SVD18.0_D1-5A-1800             Time=0)
+(007. N8     U5M1_VIBORKA_1                     MCS_5M1 Zmin=31.9  || T1  H1  D1  S2_FRD20_G7-4FS-2000-M            Time=2)
+(008. N9     U5M1_55_PR0.5                      MCS_5M1 Zmin=62.0  || T1  H1  D1  S2_FRD20_G7-4FS-2000-M            Time=0)
+(009. N10    U5M1_SKOS_PR1                      MCS_5M1 Zmin=51.5  || T1  H1  D1  S2_FRD20_G7-4FS-2000-M            Time=0)
+(010. N11    U5M1_SKOS_PR2                      MCS_5M1 Zmin=21.6  || T1  H1  D1  S2_FRD20_G7-4FS-2000-M            Time=0)
+...
+(140. N141   U5M1_KROMKA_10                     MCS_5M1 Zmin=27.6  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(141. N142   U5M1_KROMKA_11                     MCS_5M1 Zmin=14.5  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(142. N143   U5M1_KROMKA_13_1_INSTANCE_2        MCS_5M1 Zmin=92.8  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(143. N144   U5M1_KROMKA_13_2_INSTANCE_2        MCS_5M1 Zmin=92.8  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(144. N145   U5M1_KROMKA_12                     MCS_5M1 Zmin=14.5  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(145. N146   U5M1_KROMKA_13_1                   MCS_5M1 Zmin=92.8  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(146. N147   U5M1_KROMKA_13_2                   MCS_5M1 Zmin=92.8  || T10 H10 D10 S2_CNFD10_G8-2CH90-1000-M30       Time=0)
+(========== OPERATION LIST END ==========)</code></pre>
         </div>
-    </section>
 
-    <!-- Секция: Примеры работ (серый фон - чередование) -->
-    <section class="section" style="background-color: var(--light);" id="portfolio">
-        <div class="container">
-            <h2 class="section-title">Примеры работ</h2>
-            <p class="section-subtitle">Станки, для которых были разработаны постпроцессоры</p>
-            
-            <div class="portfolio-grid">
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="images/stan1.jpg" alt="Komatech">
-                        <span class="portfolio-badge">3 оси</span>
-                    </div>
-                    <div class="portfolio-content">
-                        <h3>Обрабатывающий центр Komatech</h3>
-                        <span class="machine-type">Фрезерный станок Komatech</span>
-                        <p>Постпроцессор для 3-осевого фрезерного станка Komatech. Стойка Fanuc.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Постпроцессор</span>
-                            <span class="tag">Fanuc</span>
-                            <span class="tag">3 оси</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="images/stan2.jpg" alt="Vesta">
-                        <span class="portfolio-badge">3 оси</span>
-                    </div>
-                    <div class="portfolio-content">
-                        <h3>Вертикально-фрезерный центр Vesta</h3>
-                        <span class="machine-type">Фрезерный станок 3х-координатный</span>
-                        <p>Постпроцессор для обрабатывающего центра Vesta 1000. Стойка Fanuc.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Постпроцессор</span>
-                            <span class="tag">Fanuc</span>
-                            <span class="tag">3 оси</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="images/stan3.jpg" alt="MIKRO">
-                        <span class="portfolio-badge">3 оси</span>
-                    </div>
-                    <div class="portfolio-content">
-                        <h3>Высокоточный фрезерный станок</h3>
-                        <span class="machine-type">Фрезерный станок MIKRO Heidenhain</span>
-                        <p>Постпроцессор для высокоскоростного фрезерного станка MIKRO. Стойка Heidenhain-530.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Постпроцессор</span>
-                            <span class="tag">Heidenhain 530</span>
-                            <span class="tag">3 оси</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="images/stan4.jpg" alt="SPINER">
-                        <span class="portfolio-badge">5 осей</span>
-                    </div>
-                    <div class="portfolio-content">
-                        <h3>5-координатный фрезерный станок</h3>
-                        <span class="machine-type">SPINER TNC620</span>
-                        <p>Постпроцессор для 5-осевого фрезерного станка SPINER. Стойка Heidenhain-620.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Постпроцессор</span>
-                            <span class="tag">Heidenhain 620</span>
-                            <span class="tag">5 осей</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="portfolio-card">
-                    <div class="portfolio-image">
-                        <img src="images/stan5.jpg" alt="IMU">
-                        <span class="portfolio-badge">5 осей</span>
-                    </div>
-                    <div class="portfolio-content">
-                        <h3>Обрабатывающий центр IMU 5Х 400</h3>
-                        <span class="machine-type">IMU 5Х 400 PRO</span>
-                        <p>Постпроцессор для 5-осевого фрезерного станка IMU. Стойка HNC.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Постпроцессор</span>
-                            <span class="tag">HNC</span>
-                            <span class="tag">5 осей</span>
-                        </div>
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </section>
+        <div class="code-legend">
+            <h3 data-en="What the Parameters Mean">Что означают параметры</h3>
 
-    <!-- Секция: Готовые постпроцессоры (светлый фон - чередование) -->
-    <section class="section">
-        <div class="container">
-            <h2 class="section-title">Готовые постпроцессоры</h2>
-            <p class="section-subtitle">Постпроцессоры, уже разработанные под различные станки и стойки ЧПУ</p>
-            
-            <div class="ready-postprocessors">
-                <ul class="postprocessors-list">
-                    <li><i class="fas fa-check-circle"></i> Fanuc-0i-MD_3x</li>
-                    <li><i class="fas fa-check-circle"></i> Fanuc-0i-MD_4x</li>
-                    <li><i class="fas fa-check-circle"></i> FMS3000</li>
-                    <li><i class="fas fa-check-circle"></i> HAAS_ST-30Y</li>
-                    <li><i class="fas fa-check-circle"></i> HNC (3 оси)</li>
-                    <li><i class="fas fa-check-circle"></i> IMU_5X_400 HNC (5 осей)</li>
-                    <li><i class="fas fa-check-circle"></i> Komatech_3x (Fanuc)</li>
-                    <li><i class="fas fa-check-circle"></i> Match3</li>					
-                    <li><i class="fas fa-check-circle"></i> Vesta (Fanuc)</li>
-                    <li><i class="fas fa-check-circle"></i> MIKRO (Heidenhain)</li>
-                    <li><i class="fas fa-check-circle"></i> SPINER (Heidenhain)</li>
-                    <li><i class="fas fa-check-circle"></i> IMU (HNC)</li>
+            <!-- 1. Шапка программы -->
+            <div class="legend-item">
+                <h4 data-en="Program Header">Шапка программы</h4>
+                <ul>
+                    <li><code>O01112</code> — <span data-en="program number">номер программы</span></li>
+                    <li><code>(9-A-7755.01.00.046_CAM)</code> — <span data-en="part name / drawing number">название детали / номер чертежа</span></li>
+                    <li><code>(D:\Rabota\...)</code> — <span data-en="path to the source NX project">путь к исходному проекту NX</span></li>
+                    <li><code>(NA IZNOS &lt;- SISTEMA KORREKCII)</code> — <span data-en="tool radius correction mode (wear or radius)">режим коррекции инструмента (на износ или на радиус)</span></li>
+                    <li><code>(Data: 12.11.2025 10:50:40)</code> — <span data-en="date and time of generation">дата и время генерации</span></li>
+                    <li><code>(Machine: IMU_5X_400 | PostVer: 01.01.2026 | Creator: ...)</code> — <span data-en="machine, postprocessor version, author">станок, версия постпроцессора, автор</span></li>
+                    <li><code>(Machine Time: 00:52 | 52 min)</code> — <span data-en="machine time of processing">машинное время обработки</span></li>
+                    <li><code>(G54 - Zmin=-12.5 Zmax=150. Xmin=... Xmax=... Ymin=... Ymax=...)</code> — <span data-en="limit values of coordinates in the specified coordinate system: minimum and maximum Z, X, Y">предельные значения координат в указанной системе отсчёта: минимальная и максимальная координата по Z, X, Y</span></li>
                 </ul>
-                <p style="margin-top: 1.5rem; text-align: center; color: var(--gray);">Если вашей стойки нет в списке — напишите, доработаем имеющиеся постпроцессоры под ваш станок.</p>
+            </div>
+
+            <!-- 2. Список инструмента: фреза -->
+            <div class="legend-item">
+                <h4 data-en="Tool List — End Mill">Список инструмента — фреза</h4>
+                <ul>
+                    <li><code>(T1 FRD20RL60 S2_FRD20_G7-4FS-2000-M D=20 FL=45 RL=60 L=100 z=4 ER32-70-50 Out=60 TCut=7)</code></li>
+                    <li><code>T1</code> — <span data-en="tool number in the magazine">порядковый номер в магазине</span></li>
+                    <li><code>FRD20RL60</code> — <span data-en="type and main parameter (usually diameter)">тип и значение основного параметра (обычно диаметр)</span></li>
+                    <li><code>S2_FRD20_G7-4FS-2000-M</code> — <span data-en="article number in the database (catalog)">артикул в базе данных (по каталогу)</span></li>
+                    <li><code>D=20</code> — <span data-en="diameter">диаметр</span></li>
+                    <li><code>FL=45</code> — <span data-en="cutting length">длина режущей части</span></li>
+                    <li><code>RL=60</code> — <span data-en="relief height (neck)">высота занижения (шейки)</span></li>
+                    <li><code>L=100</code> — <span data-en="overall length">общая длина</span></li>
+                    <li><code>z=4</code> — <span data-en="number of teeth">количество зубьев</span></li>
+                    <li><code>ER32-70-50</code> — <span data-en="collet chuck ER32, length 70 mm, nut diameter 50 mm">патрон цанга ER32, длина 70 мм, диаметр по гайке 50 мм</span></li>
+                    <li><code>Out=60</code> — <span data-en="tool overhang from the chuck">вылет из патрона</span></li>
+                    <li><code>TCut=7</code> — <span data-en="cutting time (direct work on material), min">время резки (непосредственная работа по материалу), мин</span></li>
+                </ul>
+            </div>
+
+            <!-- 3. Список инструмента: сверло -->
+            <div class="legend-item">
+                <h4 data-en="Tool List — Drill">Список инструмента — сверло</h4>
+                <ul>
+                    <li><code>(T12 SVD18 S2_SVD18.0_D1-5A-1800 D=18 FL=71 AL=95 L=143 PA=140grad ER32-70-50 Out=99 TCut=1)</code></li>
+                    <li><code>T12</code> — <span data-en="tool number in the magazine">порядковый номер в магазине</span></li>
+                    <li><code>SVD18</code> — <span data-en="type and main parameter (drill, diameter 18)">тип и значение основного параметра (сверло, диаметр 18)</span></li>
+                    <li><code>S2_SVD18.0_D1-5A-1800</code> — <span data-en="article number in the database (catalog)">артикул в базе данных (по каталогу)</span></li>
+                    <li><code>D=18</code> — <span data-en="diameter">диаметр</span></li>
+                    <li><code>FL=71</code> — <span data-en="cutting length">длина режущей части</span></li>
+                    <li><code>AL=95</code> — <span data-en="working length">длина рабочей части</span></li>
+                    <li><code>L=143</code> — <span data-en="overall length">общая длина</span></li>
+                    <li><code>PA=140grad</code> — <span data-en="point angle (140°)">угол при вершине (140°)</span></li>
+                    <li><code>ER32-70-50</code> — <span data-en="collet chuck ER32, length 70 mm, nut diameter 50 mm">патрон цанга ER32, длина 70 мм, диаметр по гайке 50 мм</span></li>
+                    <li><code>Out=99</code> — <span data-en="tool overhang from the chuck">вылет из патрона</span></li>
+                    <li><code>TCut=1</code> — <span data-en="cutting time, min">время резки, мин</span></li>
+                </ul>
+            </div>
+
+            <!-- 4. Операции -->
+            <div class="legend-item">
+                <h4 data-en="Operations">Операции</h4>
+                <ul>
+                    <li><code>N2 (Operation_1: U5M1_SVERL_D18_1_PR Zmin=61.891 Time=0)</code> — <span data-en="frame number, operation number, name, minimum Z for this operation, cutting time. Minimum Z is useful for safety: you control whether the tool will cut into the table or vise.">кадр, номер операции, название, минимальная Z для этой операции, время резки. <strong>Минимальная Z</strong> удобна для безопасности: контролируете, не врежется ли инструмент в стол или тиски.</span></li>
+                    <li data-en="When the tool is changed, the operation block displays a line with this tool and its parameters (see tool list above).">При смене инструмента в блоке операции выводится строка с этим инструментом и его параметрами (см. список инструмента выше).</li>
+                    <li><code>G54</code> — <span data-en="work coordinate system">рабочая система координат</span></li>
+                    <li><code>G43.4 H12</code> — <span data-en="tool length compensation with 5-axis support">коррекция длины инструмента с поддержкой 5 осей</span></li>
+                    <li><code>G68.3 X0 Y0 Z0 I-90 J0 K0</code> — <span data-en="rotary axes orientation (5-axis)">ориентация поворотных осей (5 осей)</span></li>
+                    <li><code>S1800 M03</code> — <span data-en="spindle speed and direction">обороты и направление шпинделя</span></li>
+                    <li><code>G98 G83 ... Q5</code> — <span data-en="drilling cycle with pecking">цикл сверления с выводом стружки</span></li>
+                    <li><code>G80</code> — <span data-en="cancel canned cycle">отмена постоянного цикла</span></li>
+                    <li><code>G69</code> — <span data-en="cancel coordinate system rotation">отмена поворота системы координат</span></li>
+                    <li><code>G49</code> — <span data-en="cancel tool length compensation">отмена коррекции длины инструмента</span></li>
+                    <li><code>M30</code> — <span data-en="end of program">конец программы</span></li>
+                </ul>
+            </div>
+
+            <!-- 5. Список операций в конце файла -->
+            <div class="legend-item">
+                <h4 data-en="Operation List at the End of the File">Список операций в конце файла</h4>
+                <p data-en="At the end of the file, a summary table of operations is output — convenient for quick analysis and verification. Line format:">В конце файла выводится сводная таблица операций — удобно для быстрого анализа и проверки. Формат строки:</p>
+                <p><code>(001. N2 U5M1_SVERL_D18_1_PR MCS_5M1 Zmin=61.9 || T12 H12 D0 S2_SVD18.0_D1-5A-1800 Time=0)</code></p>
+                <ul>
+                    <li><code>001.</code> — <span data-en="operation sequence number">порядковый номер операции</span></li>
+                    <li><code>N2</code> — <span data-en="frame number in G-code where the operation starts">номер кадра в G-коде, с которого начинается операция</span></li>
+                    <li><code>U5M1_SVERL_D18_1_PR</code> — <span data-en="operation name">название операции</span></li>
+                    <li><code>MCS_5M1</code> — <span data-en="coordinate system in which the operation is performed">система координат, в которой выполняется операция</span></li>
+                    <li><code>Zmin=61.9</code> — <span data-en="minimum Z coordinate in this coordinate system">минимальная координата по Z в этой системе координат</span></li>
+                    <li><code>T12</code> — <span data-en="tool number">номер инструмента</span></li>
+                    <li><code>H12</code> — <span data-en="length corrector">корректор на длину</span></li>
+                    <li><code>D0</code> — <span data-en="radius corrector (0 — no correction)">корректор на радиус (0 — без коррекции)</span></li>
+                    <li><code>S2_SVD18.0_D1-5A-1800</code> — <span data-en="tool article number">артикул инструмента</span></li>
+                    <li><code>Time=0</code> — <span data-en="cutting time in minutes">время резки в минутах</span></li>
+                </ul>
+            </div>
+
+            <!-- 6. Встроенная защита -->
+            <div class="legend-item legend-accent">
+                <h4 data-en="Built-in Protection">Встроенная защита</h4>
+                <p data-en="The postprocessors have built-in protection that helps avoid errors during routine programmer work:">В постпроцессоры встроена защита, которая позволяет избежать ошибок при рутинной работе программиста:</p>
+                <ul>
+                    <li data-en="Checking that all toolpaths are in the same coordinate system (prevents errors when copying operations between setups).">Проверка, что все траектории в одной системе координат (защита от ошибок при копировании операций между установами).</li>
+                    <li data-en="Checking that tool number and corrector number match (T12 → H12, D12).">Проверка совпадения номера инструмента и корректора (T12 → H12, D12).</li>
+                    <li data-en="Checking that the tool has a D corrector before enabling G41/G42 (prevents errors when a center drill is used as a chamfer mill with a corrector).">Проверка, что у инструмента задан корректор D перед включением G41/G42 (защита от ошибок, когда центровочным сверлом пытаются работать как фасочной фрезой с корректором).</li>
+                    <li data-en="Checking that G41/G42 is enabled on a linear move (G1), not on an arc (G2/G3).">Проверка, что G41/G42 включается на линейном перемещении (G1), а не на дуге (G2/G3).</li>
+                </ul>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Секция: Программы и 3D модели (серый фон - чередование) -->
-    <section class="section" style="background-color: var(--light);" id="showcase">
-        <div class="container" id="cnc-programs">
-            <h2 class="section-title">Программы и 3D модели</h2>
-            <p class="section-subtitle">Примеры разработанных управляющих программ и 3D моделей для ЧПУ</p>
-            
-            <div class="carousel-container">
-                <button class="carousel-btn prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
-                
-                <div class="carousel-track-container">
-                    <ul class="carousel-track" id="track">
-                        <li class="carousel-slide current-slide">
-                            <img src="images/k1.jpg" alt="Обработка рамы #1">
-                            <div class="slide-caption">Обработка рамы #1 (Алюминий)</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k2.jpg" alt="Обработка рамы #2">
-                            <div class="slide-caption">Обработка рамы #2 (Алюминий)</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k3.jpg" alt="3D модель крышки">
-                            <div class="slide-caption">3D модель крышки</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k4.jpg" alt="3D модель кронштейна">
-                            <div class="slide-caption">3D модель кронштейна</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k5.jpg" alt="3D модель корпуса">
-                            <div class="slide-caption">3D модель и обработка корпуса #1</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k6.jpg" alt="Обработка корпуса #2">
-                            <div class="slide-caption">3D модель и обработка корпуса #2</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k7.jpg" alt="Корпус прибора">
-                            <div class="slide-caption">Программа обработки корпуса прибора</div>
-                        </li>
-                        <li class="carousel-slide">
-                            <img src="images/k8.jpg" alt="Деталь сложной формы">
-                            <div class="slide-caption">Программа обработки детали сложной формы</div>
-                        </li>
-                    </ul>
+<!-- ==================== ПОСТПРОЦЕССОРЫ ДЛЯ СТАНКОВ ==================== -->
+<section class="section section-light" id="postprocessors">
+    <div class="container">
+        <h2 class="section-title" data-en="Postprocessors for Machines">Постпроцессоры для станков</h2>
+        <p class="section-sub" data-en="Ready-made postprocessors that I use every day. Hundreds of programs written, tens of thousands of parts manufactured.">Готовые постпроцессоры, которыми я пользуюсь каждый день. Написаны сотни программ, изготовлены десятки тысяч деталей.</p>
+
+        <div class="services-grid">
+            <!-- Fanuc 3-5 осей -->
+            <div class="service-card">
+                <h3 data-en="Fanuc (3 – 5 axes)">Fanuc (3 – 5 осей)</h3>
+                <p data-en="For 3-axis and 5-axis milling machines with Fanuc control.">Для 3-осевых и 5-осевых фрезерных станков со стойкой Fanuc.</p>
+                <div class="service-image">
+                    <img src="images/stan1.jpg" alt="Fanuc 3-5 axes">
                 </div>
-
-                <button class="carousel-btn next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                <ul class="service-list">
+                    <li data-en="Vesta-600 (Fanuc)">Vesta-1000 (Fanuc)</li>
+                    <li data-en="Komatech GMT430 (Fanuc)">Komatech GMT430 (Fanuc)</li>
+                    <li data-en="Other Fanuc-based machines are possible with minor postprocessor adjustments for your machine's specifics.">Любые другие станки на базе Fanuc возможны незначительные правки постпроцессора под особенности вашего станка</li>
+                </ul>
             </div>
-            
-            <div class="carousel-nav" id="carouselNav"></div>
-        </div>
-    </section>
 
-    <!-- Секция: Стоимость (светлый фон) -->
-    <section class="section" id="pricing-services">
-        <div class="container">
-            <h2 class="section-title">Стоимость услуг</h2>
-            <p class="section-subtitle">Цена зависит от сложности задачи и объема работ</p>
-            
-            <div class="pricing-services-grid">
-                <div class="pricing-services-card">
-                    <h3>Разработка постпроцессора</h3>
-                    <div class="price">от 60 000 <span>₽</span></div>
-                    <p class="price-note">Зависит от сложности станка и стойки ЧПУ. Работаю на базе ранее разработанных постов.</p>
-                    <ul class="pricing-features-list">
-                        <li>Анализ</li>
-                        <li>Разработка</li>
-                        <li>Тестирование</li>
-                        <li>Корректировка</li>
-                        <li>Поддержка 1 год</li>
-                        <li>Обучение</li>
-                    </ul>
-                    <a href="#contacts" class="cta-button" style="width: 100%; text-align: center;">Обсудить задачу</a>
+            <!-- HNC 3-5 осей -->
+            <div class="service-card">
+                <h3 data-en="HNC (China, 3 – 5 axes)">HNC (Китай, 3 – 5 осей)</h3>
+                <p data-en="HNC and other Chinese controls close to Fanuc code or supporting it.">HNC и другие китайские стойки близкие к коду Fanuc или с его поддержкой.</p>
+                <div class="service-image">
+                    <img src="images/stan2.jpg" alt="HNC 3-5 axes">
                 </div>
-                
-                <div class="pricing-services-card">
-                    <h3>Программы ЧПУ и 3D модели</h3>
-                    <div class="price">от 5 000 <span>₽</span></div>
-                    <p class="price-note">1 000 рублей за час работы</p>
-                    <ul class="pricing-features-list">
-                        <li>3D моделирование</li>
-                        <li>Чертежи</li>
-                        <li>Создание УП</li>
-                        <li>Карты наладок</li>
-                        <li>Оптимизация времени</li>
-                        <li>Работа в NX / SolidWorks</li>
-                    </ul>
-                    <a href="#contacts" class="cta-button" style="width: 100%; text-align: center;">Создать 3D модель, УП</a>
+                <ul class="service-list">
+                    <li data-en="IMU 5X 400 PRO (HNC — 5 axes)">IMU 5X 400 PRO (HNC — 5 осей)</li>
+                    <li data-en="IRONMAC IMV-10.55 (HNC — 3 axes)">IRONMAC IMV-10.55 (HNC — 3 оси)</li>
+                    <li data-en="Other HNC-based machines">Другие станки на базе HNC</li>
+                    <li data-en="Other machines with Fanuc-like code, e.g. HAAS, etc.">Любые другие станки с кодом близким к Fanuc например HAAS, FMS3000 и т.п.</li>
+                </ul>
+            </div>
+
+            <!-- Heidenhain ISO -->
+            <div class="service-card">
+                <h3 data-en="Heidenhain ISO">Heidenhain ISO</h3>
+                <p data-en="For Heidenhain controls operating in ISO code mode (TNC 530, TNC 620).">Для стоек Heidenhain, работающих в режиме ISO-кода (TNC 530, TNC 620).</p>
+                <div class="service-image">
+                    <img src="images/stan3.jpg" alt="Heidenhain ISO">
                 </div>
+                <ul class="service-list">
+                    <li data-en="MIKRO (Heidenhain 530 — 3 axes)">MIKRO (Heidenhain 530 — 3 оси)</li>
+                    <li data-en="SPINER (Heidenhain 620 — 5 axes)">SPINER (Heidenhain 620 — 5 осей)</li>
+                </ul>
             </div>
         </div>
-    </section>
 
-  <!-- Секция: Контакты -->
-    <section class="section contacts" id="contacts">
-        <div class="container">
-            <h2 class="section-title">Контакты и время работы</h2>
-            <p class="contacts-subtitle">Свяжитесь для получения консультации. Поможем с внедрением <strong>системы учета инструмента на предприятии</strong>.</p>
-            
-            <div class="contact-info">
-                <!-- Время работы -->
-                <div class="contact-item">
-                    <div class="contact-icon"><i class="far fa-clock"></i></div>
-                    <div class="contact-text">
-                        <h4>Время работы</h4>
-                        <p>8:00 - 18:00 (МСК)</p>
-                    </div>
-                </div>
+        <!-- Примечание -->
+        <div class="services-note-block">
+            <p data-en="If your machine is not in the list — write to me. I do not develop new postprocessors from scratch. But the ones I have already written can be modified for your machine's specifics.">Из-за нехватки времени я не разрабатываю новые постпроцессоры с нуля. Но те, что я уже написал, можно модифицировать под особенности вашего станка. Если вашего станка нет в списке, напишите мне.</p>
+        </div>
+    </div>
+</section>
 
-                <!-- Email -->
-                <div class="contact-item">
-                    <div class="contact-icon"><i class="far fa-envelope"></i></div>
-                    <div class="contact-text">
-                        <h4>Электронная почта</h4>
-                        <p>dbtools@bk.ru</p>
-                    </div>
-                </div>
+<!-- ==================== КОНТАКТЫ / ЗАКАЗ ==================== -->
+<section class="section" id="contacts-services">
+    <div class="container">
+        <div class="contact-cta">
+            <h2 data-en="Contact Me">Связаться со мной</h2>
+            <p data-en="Are you interested in ready-made postprocessors for Fanuc, Heidenhain, HNC, FMS3000 for Siemens NX? Writing control programs in Siemens NX or 3D modeling? Write to me — let's discuss!">Вас интересуют готовые постпроцессоры под Fanuc, Heidenhain, HNC, FMS3000 для программы Siemens NX? Написание управляющих программ в среде Siemens NX или 3D-моделирование? Напишите мне — обсудим!</p>
+            <a href="index.html#contacts" class="btn btn-red" data-en="Contact Me">Связаться со мной</a>
+        </div>
+    </div>
+</section>
 
-                <!-- Телефон / Telegram -->
-                <div class="contact-item">
-                    <div class="contact-icon"><i class="fab fa-telegram"></i></div>
-                    <div class="contact-text">
-                        <h4>Телефон / MAX</h4>
-                        <p>+7 (901) 871-З5-З5</p>
-                    </div>
+<!-- ==================== FOOTER ==================== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><span></span><span></span><span></span></div>
+                    <div>DBTools</div>
                 </div>
+                <p data-en="Tool Accounting System">Система учета инструмента</p>
             </div>
-        </div> 
-    </section>
-
-    <!-- ПОДВАЛ -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col-left">
-                    <div class="footer-logo">
-                        <i class="fa-solid fa-screwdriver-wrench footer-logo-icon"></i>
-                        <div>
-                            <div class="footer-logo-text">DBTools</div>
-                            <div class="footer-logo-subtitle">Система учета инструмента</div>
-                        </div>
-                    </div>
-                    <p class="footer-description">
-                        Программа учета режущего и мерительного инструмента для предприятий металлообработки.
-                    </p>
-                </div>
-                
-                <div class="footer-col-center">
-                    <ul class="footer-services-list">
-                        <li><a href="index.html">Учет инструмента</a></li>
-                        <li><a href="services.html#postprocessors">Постпроцессоры</a></li>
-                        <li><a href="services.html#cnc-programs">Программы ЧПУ</a></li>
-                        <li><a href="services.html#3d-modeling">3D Моделирование</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-col-right">
-                    <div class="social-links">
-                        <!-- Rutube (просто иконка Play) -->
-                        <a href="https://rutube.ru/channel/67167419/" target="_blank" title="Rutube">
-                            <i class="fa-solid fa-play"></i>
-                        </a>
-                        <!-- YouTube -->
-                        <a href="#" target="_blank" title="YouTube">
-                            <i class="fa-brands fa-youtube"></i>
-                        </a>
-                        <!-- VK -->
-                        <a href="https://vk.com/dbtools" target="_blank" title="VKontakte">
-                            <i class="fa-brands fa-vk"></i>
-                        </a>
-                    </div>
-                </div>
+            <div class="footer-center">
+                <p data-en="Organize. Track. Optimize.">Организуйте. Отслеживайте. Оптимизируйте.</p>
+                <p data-en="Tool accounting program for metalworking.">Программа учета инструмента для металлообработки.</p>
             </div>
-            <div class="copyright">
-                &copy; 2025-2027 DBTools. Программа учета инструмента на производстве
+            <div class="footer-social">
+                <h4 data-en="We are on social media">Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="https://vkvideo.ru/playlist/-234521620_3" target="_blank" title="VKontakte">VK</a>
+                    <a href="https://rutube.ru/plst/1934109" target="_blank" title="Rutube">RT</a>
+                </div>
             </div>
         </div>
-    </footer>
+        <div class="footer-bottom" data-en="© 2025–2027 DBTools. Version 3.5">
+            © 2025–2027 DBTools. Версия 3.5
+        </div>
+    </div>
+</footer>
 
-    <script>
-        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
-            document.getElementById('navLinks').classList.toggle('active');
-        });
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', function() {
-                document.getElementById('navLinks').classList.remove('active');
-            });
-        });
+<!-- ==================== JS ==================== -->
+<script>
+    // Переключатель языка (RU/EN)
+    (function() {
+        const ruBtn = document.querySelector('.lang-switch a[data-lang="ru"]');
+        const enBtn = document.querySelector('.lang-switch a[data-lang="en"]');
+        if (!ruBtn || !enBtn) return;
 
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
-                }
-            });
+        document.querySelectorAll('[data-en]').forEach(el => {
+            el.dataset.ru = el.innerHTML;
         });
 
-        const track = document.getElementById('track');
-        const slides = Array.from(track.children);
-        const nextBtn = document.getElementById('nextBtn');
-        const prevBtn = document.getElementById('prevBtn');
-        const navContainer = document.getElementById('carouselNav');
-        
-        let currentIndex = 0;
-        let autoPlayInterval;
-
-        slides.forEach((_, index) => {
-            const dot = document.createElement('button');
-            dot.classList.add('carousel-dot');
-            if (index === 0) dot.classList.add('current-dot');
-            dot.addEventListener('click', () => {
-                moveToSlide(index);
-                resetAutoPlay();
+        function setLang(lang) {
+            document.querySelectorAll('[data-en]').forEach(el => {
+                el.innerHTML = (lang === 'en') ? el.dataset.en : el.dataset.ru;
             });
-            navContainer.appendChild(dot);
-        });
-
-        const dots = Array.from(navContainer.children);
-
-        function updateDots(index) {
-            dots.forEach(dot => dot.classList.remove('current-dot'));
-            dots[index].classList.add('current-dot');
+            document.documentElement.lang = lang;
+            ruBtn.classList.toggle('active', lang === 'ru');
+            enBtn.classList.toggle('active', lang === 'en');
         }
 
-        function moveToSlide(index) {
-            if (index < 0) index = slides.length - 1;
-            if (index >= slides.length) index = 0;
-            
-            const amountToMove = -100 * index;
-            track.style.transform = `translateX(${amountToMove}%)`;
-            currentIndex = index;
-            updateDots(currentIndex);
-        }
+        ruBtn.addEventListener('click', e => { e.preventDefault(); setLang('ru'); });
+        enBtn.addEventListener('click', e => { e.preventDefault(); setLang('en'); });
+    })();
+</script>
 
-        function nextSlide() {
-            moveToSlide(currentIndex + 1);
-        }
-
-        function prevSlide() {
-            moveToSlide(currentIndex - 1);
-        }
-
-        function startAutoPlay() {
-            autoPlayInterval = setInterval(nextSlide, 4000);
-        }
-
-        function resetAutoPlay() {
-            clearInterval(autoPlayInterval);
-            startAutoPlay();
-        }
-
-        if (nextBtn && prevBtn) {
-            nextBtn.addEventListener('click', () => {
-                nextSlide();
-                resetAutoPlay();
-            });
-
-            prevBtn.addEventListener('click', () => {
-                prevSlide();
-                resetAutoPlay();
-            });
-        }
-
-        startAutoPlay();
-    </script>
 </body>
 </html>
