@@ -578,6 +578,7 @@ nav ul li a:hover { color: var(--red); }
    БЛОГ (blog.html) — в стиле нового сайта
    ============================================================ */
 
+
 /* --- Hero + оглавление --- */
 .blog-page { background: #fff; }
 
@@ -630,7 +631,6 @@ nav ul li a:hover { color: var(--red); }
 .toc-card:hover {
     box-shadow: 0 6px 18px rgba(0,0,0,0.08);
     border-color: var(--red);
-    /* никаких translateY — без прыжков */
 }
 .toc-icon {
     flex-shrink: 0;
@@ -662,6 +662,8 @@ nav ul li a:hover { color: var(--red); }
     margin-bottom: 30px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.03);
     transition: box-shadow 0.3s ease;
+    /* якорь при переходе — отступ сверху, чтобы заголовок не прятался под шапкой */
+    scroll-margin-top: 90px;
 }
 .blog-article:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
 
@@ -700,13 +702,10 @@ nav ul li a:hover { color: var(--red); }
     margin-bottom: 18px;
 }
 .article-full {
-    display: none;
     font-size: 16px;
     color: #444;
     line-height: 1.8;
 }
-.blog-article.expanded .article-full { display: block; }
-.blog-article.expanded .article-excerpt { display: none; }
 
 .article-full h3 {
     font-size: 22px;
@@ -755,7 +754,6 @@ nav ul li a:hover { color: var(--red); }
     border-radius: 4px;
     font-weight: 600;
     font-size: 15px;
-    /* Белая с красной рамкой и красным текстом (по умолчанию) */
     background: #fff;
     color: var(--red);
     border: 2px solid var(--red);
@@ -766,10 +764,9 @@ nav ul li a:hover { color: var(--red); }
     background: var(--red);
     color: #fff;
     border-color: var(--red);
-    /* без подпрыгиваний */
 }
 
-/* --- Кнопка «Читать подробнее» --- */
+/* --- Ссылка «Читать подробнее» (бывшая кнопка) --- */
 .read-more-btn {
     display: inline-flex;
     align-items: center;
@@ -782,6 +779,7 @@ nav ul li a:hover { color: var(--red); }
     font-weight: 600;
     font-size: 15px;
     cursor: pointer;
+    text-decoration: none;
     transition: color 0.2s ease;
 }
 .read-more-btn:hover { color: #a00d25; }
@@ -842,6 +840,36 @@ nav ul li a:hover { color: var(--red); }
     text-align: center;
     font-style: italic;
     margin-top: 1.5rem;
+}
+
+/* --- Навигация в конце статьи (красная, в стиле сайта) --- */
+.article-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.article-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px 16px;
+    border: 1px solid var(--red);
+    border-radius: 6px;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.article-nav a:hover {
+    background: var(--red);
+    color: #fff;
+    border-color: var(--red);
 }
 
 /* --- Адаптивность блога --- */
