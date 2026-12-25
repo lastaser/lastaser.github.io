@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Решения для учёта инструмента | DBTools</title>
+    <meta name="description" content="Статьи и решения по организации учета инструмента на производстве. Проблемы потери, списания, инвентаризации инструмента и их автоматизация с помощью DBTools.">
+    <meta name="keywords" content="учет инструмента на производстве, потеря инструмента, списание инструмента, инвентаризация инструмента, автоматизация учета, инструментальное хозяйство">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "DBTools - Программа учета инструмента",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Windows",
+        "description": "Программа учета режущего инструмента на производстве. Система учета инструмента.",
+        "offers": [{"@type": "Offer", "name": "Бессрочная лицензия", "price": "20000", "priceCurrency": "RUB"}],
+        "author": {"@type": "Organization", "name": "DBTools", "url": "https://dbtools.ru"}
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Яндекс.Метрика -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105734714', 'ym');
+        ym(105734714, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/105734714" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+
+<!-- ==================== HEADER ==================== -->
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-icon"><span></span><span></span><span></span></div>
+            <div class="logo-text">DB<span>Tools</span></div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html" data-en="Home">Главная</a></li>
+                <li><a href="services.html" class="active" data-en="Postprocessors">Постпроцессоры</a></li>				
+                <li><a href="resheniya.html" class="active" data-en="Solutions">Решения</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="lang-switch">
+                <a href="#" class="active" data-lang="ru">RU</a>
+                <a href="#" data-lang="en">EN</a>
+            </div>
+            <div class="header-slogan">Tools. Inventory. Productivity.</div>
+        </div>
+    </div>
+</header>
+
+<!-- ==================== BLOG HERO + TOC ==================== -->
+<main class="blog-page">
+    <section class="blog-hero">
+        <div class="container">
+            <h1>Решения для учёта инструмента на производстве</h1>
+            <p class="blog-subtitle">Здесь мы собрали ответы на частые вопросы и разбираем, как программа DBTools решает конкретные проблемы в инструментальном хозяйстве вашего предприятия</p>
+
+            <nav class="blog-toc">
+                <h2><i class="fas fa-list"></i> Содержание</h2>
+                <div class="toc-grid">
+                    <a href="#article1" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-search"></i></div>
+                        <div class="toc-title">Как найти инструмент за 30 секунд</div>
+                    </a>
+                    <a href="#article2" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-ban"></i></div>
+                        <div class="toc-title">Куда исчезает инструмент: как предотвратить потери</div>
+                    </a>
+                    <a href="#article3" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-clipboard-check"></i></div>
+                        <div class="toc-title">Инвентаризация без остановки цеха</div>
+                    </a>
+                    <a href="#article4" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-exchange-alt"></i></div>
+                        <div class="toc-title">Excel vs DBTools: почему таблицы убивают эффективность</div>
+                    </a>
+                    <a href="#article5" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="toc-title">Как рассчитать реальные нормы расхода фрез и свёрл</div>
+                    </a>
+                    <a href="#article6" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-warehouse"></i></div>
+                        <div class="toc-title">Инструментальная кладовая 2.0</div>
+                    </a>
+                    <a href="#article7" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-leaf"></i></div>
+                        <div class="toc-title">5 принципов Lean для инструментального хозяйства</div>
+                    </a>
+                    <a href="#article8" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-address-card"></i></div>
+                        <div class="toc-title">Карточка инструмента в цифре</div>
+                    </a>
+                    <a href="#article9" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-download"></i></div>
+                        <div class="toc-title">Бесплатная программа учета: как начать</div>
+                    </a>
+                    <a href="#article10" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-microscope"></i></div>
+                        <div class="toc-title">Система контроля режущего инструмента</div>
+                    </a>
+                    <a href="#article11" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-qrcode"></i></div>
+                        <div class="toc-title">QR-код для инструмента: экономия часов поиска</div>
+                    </a>
+                    <a href="#article12" class="toc-card">
+                        <div class="toc-icon"><i class="fas fa-camera"></i></div>
+                        <div class="toc-title">Сканирование QR-кодов и штрихкодов</div>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </section>
+
+    <section class="blog-content">
+        <div class="container">
+
+<!-- ==================== СТАТЬЯ 1 ==================== -->
+<article class="blog-article" id="article1">
+	<div class="article-header">
+		<h2><i class="fas fa-search"></i> Как найти нужный инструмент на складе за 30 секунд</h2>
+		<div class="article-meta">Проблема поиска | Организация склада | Автоматизация учета</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Знакомая ситуация: срочно нужна фреза определённого диаметра и длины, а где она — никто не помнит. Поиски по всему цеху отнимают драгоценное время, приводят к простоям станков и срыву сроков заказов. Рассказываем, как решить эту проблему раз и навсегда с помощью современной <strong>системы учета инструмента</strong>.</p>
+		</div>
+		<a href="resheniya/poisk-instrumenta-30-sekund.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 2 ==================== -->
+<article class="blog-article" id="article2">
+	<div class="article-header">
+		<h2><i class="fas fa-ban"></i> Куда исчезает инструмент: как предотвратить потери на производстве</h2>
+		<div class="article-meta">Управление активами | Контроль выдачи | Снижение потерь</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Сверло, фреза, ключ — сегодня были, завтра их нет. Ежегодные потери от «неучтенного» расхода инструмента могут достигать сотен тысяч рублей. В этой статье разбираемся в реальных причинах утечек и показываем, как современная <strong>система контроля выдачи инструмента</strong> создает прозрачность и устанавливает ответственность.</p>
+		</div>
+		<a href="resheniya/poteri-instrumenta.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 3 ==================== -->
+<article class="blog-article" id="article3">
+	<div class="article-header">
+		<h2><i class="fas fa-clipboard-check"></i> Инвентаризация инструмента без остановки цеха: пошаговый план</h2>
+		<div class="article-meta">Управление производством | Контроль запасов | Автоматизация учета</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Ежегодная инвентаризация фрез, сверл и оснастки — это головная боль для любого цеха: остановка производства, работа в выходные, аврал и сомнительная точность. Мы предлагаем забыть о «большом взрыве» раз в год и перейти на современную методику циклической инвентаризации, которая не требует остановки станков и гарантирует идеальную точность учета.</p>
+		</div>
+		<a href="resheniya/inventarizaciya-bez-ostanovki.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 4 ==================== -->
+<article class="blog-article" id="article4">
+	<div class="article-header">
+		<h2><i class="fas fa-exchange-alt"></i> Excel vs DBTools: почему таблицы убивают эффективность цеха</h2>
+		<div class="article-meta">Сравнение технологий | Эффективность производства | Автоматизация</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Excel кажется простым и дешевым решением для <strong>таблицы учета инструмента</strong>. Но когда речь идет о тысячах позиций фрез, сверл и оснастки, электронные таблицы превращаются в скрытого врага цеха. В этой статье — прямое сравнение, которое покажет, как специализированная <strong>программа учета инструмента</strong> спасает от потерь, простоев и хаоса.</p>
+		</div>
+		<a href="resheniya/excel-vs-dbtools.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 5 ==================== -->
+<article class="blog-article" id="article5">
+	<div class="article-header">
+		<h2><i class="fas fa-chart-line"></i> Как рассчитать реальные нормы расхода фрез и свёрл</h2>
+		<div class="article-meta">Планирование производства | Экономия затрат | Анализ данных</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Закупаете дорогостоящий твердосплавной инструмент «на глазок» или по устаревшим нормативам? Это верный путь к дефициту в ответственный момент или замороженным средствам в излишках. В этой статье вы узнаете, как на основе фактических данных производства построить объективные <strong>нормы расхода инструмента</strong>, которые экономят бюджет и предотвращают простои.</p>
+		</div>
+		<a href="resheniya/normy-rashoda-frez-sverl.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 6 ==================== -->
+<article class="blog-article" id="article6">
+	<div class="article-header">
+		<h2><i class="fas fa-warehouse"></i> Инструментальная кладовая 2.0: как организовать идеальный склад для фрез и микрометров</h2>
+		<div class="article-meta">Оптимизация производства | Логистика цеха | Управление активами</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Срочно нужна концевая фреза D10, но её нет на месте. Штангенциркуль лежит вперемешку со сверлами, а сменные пластины рассыпаны по ящикам. Хаотичное хранение режущего и мерительного инструмента — это скрытый налог на ваше производство. В этой статье — готовый план по превращению обычной кладовой в высокоорганизованную «Инструментальную кладовую 2.0», где каждая фреза имеет свой точный адрес, а поиск занимает секунды.</p>
+		</div>
+		<a href="resheniya/instrumentnaya-kladovaya-2-0.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 7 ==================== -->
+<article class="blog-article" id="article7">
+	<div class="article-header">
+		<h2><i class="fas fa-leaf"></i> 5 принципов Lean для инструментального хозяйства вашего цеха</h2>
+		<div class="article-meta">Бережливое производство | Оптимизация процессов | Управленческие решения</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Бережливое производство (Lean) — это не только про культуру и плакаты на стенах. Это мощная система устранения потерь, которую можно и нужно применять к такому ресурсоемкому активу, как <strong>инструментальное хозяйство предприятия</strong>. В этой статье мы покажем, как <strong>цифровой учет инструментов</strong> становится техническим воплощением философии Lean, создавая реальную экономию и прозрачность.</p>
+		</div>
+		<a href="resheniya/lean-instrumentalnoe-hozyaystvo.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 8 ==================== -->
+<article class="blog-article" id="article8">
+	<div class="article-header">
+		<h2><i class="fas fa-address-card"></i> Карточка инструмента в цифре: что это и зачем она нужна</h2>
+		<div class="article-meta">Основа учета | Информационный хаб | Управление активами</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Технический паспорт на фрезу, наклейка на сверле, запись в журнале выдачи — все эти разрозненные данные не дают полной картины. В современном производстве им на смену приходит единый источник правды: цифровая карточка инструмента. В этой статье простым языком объясняем, что это такое, как она создается и почему без неё невозможен эффективный <strong>учет инструментов и оснастки</strong>.</p>
+		</div>
+		<a href="resheniya/kartochka-instrumenta.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 9 ==================== -->
+<article class="blog-article" id="article9">
+	<div class="article-header">
+		<h2><i class="fas fa-download"></i> Бесплатная программа учета: как начать и на что обратить внимание</h2>
+		<div class="article-meta">Старт автоматизации | Сравнение решений | DBTools Free</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Хотите упорядочить инструмент, но пугают сложности и затраты на внедрение? Начать можно с бесплатного решения. Но как выбрать подходящее и не разочароваться? В этой статье — честный гид по миру бесплатного ПО: разберем типы программ, их скрытые ограничения и дадим пошаговый план, чтобы тестовый запуск DBTools Free принес реальную пользу, а не добавил хаоса.</p>
+		</div>
+		<a href="resheniya/besplatnaya-programma-ucheta.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 10 ==================== -->
+<article class="blog-article" id="article10">
+	<div class="article-header">
+		<h2><i class="fas fa-microscope"></i> Что такое система контроля режущего инструмента и почему она окупается</h2>
+		<div class="article-meta">Учет фрез и сверл | Контроль износа | ROI в металлообработке</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p><strong>Неконтролируемый износ дорогостоящего оснащения</strong> — скрытый враг прибыли любого цеха. Фрезы и сверла «исчезают» не только физически, но и экономически: их ресурс используется на 50-60%, переточки запаздывают, а закупки становятся хаотичными. Разбираем, как <strong>система контроля режущего инструмента</strong> превращает инструмент из расходника в управляемый актив и приносит конкретную финансовую отдачу.</p>
+		</div>
+		<a href="resheniya/sistema-kontrolya-rezhuschego-instrumenta.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 11 ==================== -->
+<article class="blog-article" id="article11">
+	<div class="article-header">
+		<h2><i class="fas fa-qrcode"></i> QR-код для инструмента: как цифровая метка экономит часы поиска</h2>
+		<div class="article-meta">Маркировка инструмента | Быстрый поиск | Автоматизация склада</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>Представьте: подходите к стеллажу с фрезами, наводите камеру телефона на любую этикетку — и через секунду видите на экране всю историю инструмента: диаметр, материал, остаток на складе, кому выдан. Это не фантастика, а реальность с системой DBTools. Рассказываем, как <strong>генерация и печать QR-кодов</strong> превращает хаотичный склад в образцовую инструментальную кладовую.</p>
+		</div>
+		<a href="resheniya/qr-kod-dlya-instrumenta.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+<!-- ==================== СТАТЬЯ 12 ==================== -->
+<article class="blog-article" id="article12">
+	<div class="article-header">
+		<h2><i class="fas fa-camera"></i> Сканирование QR-кодов и штрихкодов: веб-камера, телефон, ручной сканер</h2>
+		<div class="article-meta">Способы сканирования | Мобильный учет | Автоматизация выдачи</div>
+	</div>
+	<div class="article-body">
+		<div class="article-excerpt">
+			<p>QR-код наклеили. А что дальше? Как его считать? Можно ли использовать обычную веб-камеру компьютера или подойдет любой смартфон? И нужен ли дорогой ручной сканер? В этой статье разбираем все способы сканирования штрихкодов и QR-кодов инструмента в системе DBTools — от бюджетного до профессионального.</p>
+		</div>
+		<a href="resheniya/skanirovanie-qr-shtrihkodov.html" class="read-more-btn">Читать подробнее <i class="fas fa-chevron-right"></i></a>
+	</div>
+</article>
+
+        </div>
+    </section>
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><span></span><span></span><span></span></div>
+                    <div>DBTools</div>
+                </div>
+                <p>Система учета инструмента</p>
+            </div>
+            <div class="footer-center">
+                <p>Организуйте. Отслеживайте. Оптимизируйте.</p>
+                <p>Программа учета инструмента для металлообработки.</p>
+            </div>
+            <div class="footer-social">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="https://vkvideo.ru/playlist/-234521620_3" target="_blank" title="VKontakte">VK</a>
+                    <a href="https://rutube.ru/plst/1934109" target="_blank" title="Rutube">RT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025–2027 DBTools. Версия 3.5
+        </div>
+    </div>
+</footer>
+
+<script>
+    // ===== Lightbox =====
+    (function() {
+        const dialog = document.getElementById('lightbox');
+        if (!dialog) return;
+        const dialogImg = document.getElementById('lightbox-img');
+        document.querySelectorAll('.zoomable').forEach(img => {
+            img.addEventListener('click', function() {
+                dialogImg.src = this.src;
+                dialogImg.alt = this.alt;
+                dialog.showModal();
+            });
+        });
+        dialog.addEventListener('click', function(e) {
+            if (e.target === dialog || e.target === dialogImg) dialog.close();
+        });
+    })();
+
+    // ===== Переключатель языка =====
+    (function() {
+        const ruBtn = document.querySelector('.lang-switch a[data-lang="ru"]');
+        const enBtn = document.querySelector('.lang-switch a[data-lang="en"]');
+        if (!ruBtn || !enBtn) return;
+        document.querySelectorAll('[data-en]').forEach(el => {
+            el.dataset.ru = el.innerHTML;
+        });
+        function setLang(lang) {
+            document.querySelectorAll('[data-en]').forEach(el => {
+                el.innerHTML = (lang === 'en') ? el.dataset.en : el.dataset.ru;
+            });
+            document.documentElement.lang = lang;
+            ruBtn.classList.toggle('active', lang === 'ru');
+            enBtn.classList.toggle('active', lang === 'en');
+        }
+        ruBtn.addEventListener('click', e => { e.preventDefault(); setLang('ru'); });
+        enBtn.addEventListener('click', e => { e.preventDefault(); setLang('en'); });
+    })();
+</script>
+
+</body>
+</html>
