@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Старая главная блога → новая главная решений
+RewriteRule ^blog\.html$ /resheniya.html [R=301,L]
