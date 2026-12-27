@@ -632,6 +632,14 @@ nav ul li a:hover { color: var(--red); }
     box-shadow: 0 6px 18px rgba(0,0,0,0.08);
     border-color: var(--red);
 }
+
+/* Если .toc-grid не последний в родителе — отступ снизу и разделительная черта */
+.blog-toc .toc-grid:not(:last-child) {
+    margin-bottom: 28px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+}
+
 .toc-icon {
     flex-shrink: 0;
     width: 40px;
@@ -650,6 +658,7 @@ nav ul li a:hover { color: var(--red); }
     color: #333;
     line-height: 1.4;
 }
+
 
 /* --- Статьи --- */
 .blog-content { padding: 70px 0; }
@@ -870,6 +879,85 @@ nav ul li a:hover { color: var(--red); }
     background: var(--red);
     color: #fff;
     border-color: var(--red);
+}
+
+/* ============================================================
+   КАРТИНКИ ВНУТРИ СТАТЕЙ БЛОГА — стиль как на главной
+   ============================================================ */
+
+/* Обёртка-блок как .feature-image на главной */
+.article-image-block {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    text-align: center;
+    margin: 25px 0;
+    width: 100%;
+}
+
+/* Сама картинка — как .feature-image img на главной */
+.article-image-block img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    cursor: zoom-in;
+    transition: transform 0.25s ease;
+    margin: 0 auto;
+}
+.article-image-block img:hover {
+    transform: scale(1.02);
+}
+
+/* Подпись — как .feature-image .caption на главной */
+.article-image-block .caption {
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* --- Положение блока в статье --- */
+
+/* Слева: блок прижат к левому краю, текст обтекает справа */
+.article-image-left {
+    float: left;
+    width: 48%;
+    margin: 6px 28px 18px 0;
+}
+
+/* Справа: блок прижат к правому краю, текст обтекает слева */
+.article-image-right {
+    float: right;
+    width: 48%;
+    margin: 6px 0 18px 28px;
+}
+
+/* По центру: блок во всю ширину */
+.article-image-center {
+    float: none;
+    width: 100%;
+    margin: 25px auto;
+}
+
+/* Сброс обтекания после картинок */
+.article-full::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Адаптив: на узких экранах всё по центру во всю ширину */
+@media (max-width: 700px) {
+    .article-image-left,
+    .article-image-right {
+        float: none;
+        width: 100%;
+        max-width: 100%;
+        margin: 20px auto;
+    }
 }
 
 /* --- Адаптивность блога --- */
