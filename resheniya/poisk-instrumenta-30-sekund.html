@@ -46,7 +46,7 @@
             <ul>
                 <li><a href="../index.html" data-en="Home">Главная</a></li>
                 <li><a href="../services.html" data-en="Postprocessors">Постпроцессоры</a></li>
-                <li><a href="../blog.html" class="active" data-en="Solutions">Решения</a></li>
+                <li><a href="../resheniya.html" class="active" data-en="Solutions">Решения</a></li>
             </ul>
         </nav>
         <div class="header-right">
@@ -127,7 +127,7 @@
 
                         <!-- Навигация по блогу -->
                         <div class="article-nav">
-                            <a href="../blog.html" class="back-link"><i class="fas fa-arrow-left"></i> Все решения</a>
+                            <a href="../resheniya.html" class="back-link"><i class="fas fa-arrow-left"></i> Все решения</a>
                             <a href="poteri-instrumenta.html" class="next-link">Следующая статья <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
@@ -165,6 +165,34 @@
         </div>
     </div>
 </footer>
+
+<!-- ==================== LIGHTBOX ==================== -->
+<dialog class="lightbox" id="lightbox">
+    <img src="" alt="" id="lightbox-img">
+</dialog>
+
+<!-- ==================== JS ==================== -->
+<script>
+    // ===== Lightbox =====
+    (function() {
+        const dialog = document.getElementById('lightbox');
+        const dialogImg = document.getElementById('lightbox-img');
+
+        document.querySelectorAll('.zoomable').forEach(img => {
+            img.addEventListener('click', function() {
+                dialogImg.src = this.src;
+                dialogImg.alt = this.alt;
+                dialog.showModal();
+            });
+        });
+
+        dialog.addEventListener('click', function(e) {
+            if (e.target === dialog || e.target === dialogImg) {
+                dialog.close();
+            }
+        });
+    })();
+</script>
 
 </body>
 </html>
