@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выдача, возврат, переточка и списание инструмента в DBTools | DBTools</title>
+    <meta name="description" content="Пошаговая инструкция: полный цикл движения инструмента в DBTools — выдача наладчику, возврат на склад, направление в переточку и списание в лом. Настройки интерфейса и учёт нового инструмента.">
+    <meta name="keywords" content="выдача инструмента DBTools, возврат инструмента, переточка, списание в лом, учёт нового инструмента, настройки интерфейса, полный цикл">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Выдача, возврат, переточка и списание инструмента в DBTools",
+        "description": "Пошаговая инструкция: полный цикл движения инструмента в DBTools — выдача наладчику, возврат на склад, направление в переточку и списание в лом. Настройки интерфейса и учёт нового инструмента.",
+        "author": {"@type": "Organization", "name": "DBTools", "url": "https://dbtools.ru"},
+        "publisher": {"@type": "Organization", "name": "DBTools", "logo": {"@type": "ImageObject", "url": "https://dbtools.ru/images/favicon.png"}},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://dbtools.ru/resheniya/vydacha-vozvrat-peretochka-spisanie-instrumenta.html"}
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Яндекс.Метрика -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105734714', 'ym');
+        ym(105734714, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/105734714" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../index.html" class="logo">
+            <div class="logo-icon"><span></span><span></span><span></span></div>
+            <div class="logo-text">DB<span>Tools</span></div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="../index.html" data-en="Home">Главная</a></li>
+                <li><a href="../services.html" data-en="Postprocessors">Постпроцессоры</a></li>
+                <li><a href="../resheniya.html" class="active" data-en="Solutions">Решения</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="lang-switch">
+                <a href="#" class="active" data-lang="ru">RU</a>
+                <a href="#" data-lang="en">EN</a>
+            </div>
+            <div class="header-slogan">Tools. Inventory. Productivity.</div>
+        </div>
+    </div>
+</header>
+
+<main class="blog-page">
+    <section class="blog-content">
+        <div class="container">
+
+            <article class="blog-article" id="article25">
+                <div class="article-header">
+                    <h2><i class="fas fa-exchange-alt"></i> Выдача, возврат, переточка и списание инструмента в DBTools</h2>
+                    <div class="article-meta">Инструкция | Полный цикл движения | Настройки</div>
+                </div>
+                <div class="article-body">
+                    <div class="article-full">
+                        <p>Инструмент оприходован. Теперь рассмотрим полный цикл его движения: выдача наладчику, возврат на склад, направление в переточку и списание в лом. А также — как настроить интерфейс, чтобы видеть нужные показатели, и как включить учёт нового инструмента.</p>
+
+                        <h3>1. Настройка учёта переточки</h3>
+                        <p>В настройках, если мы осуществляем учёт инструмента в переточке, ставим соответствующую галочку - «Вести учет инструмента в Переточке».</p>
+
+                        <h3>2. Выдача инструмента наладчику</h3>
+						
+                        <div class="article-image-block article-image-right">
+                            <img src="../images/vydacha-vozvrat-peretochka-spisanie-instrumenta_1.png" alt="Форма выдачи инструмента в DBTools" class="zoomable">
+                            <div class="caption">Форма выдачи инструмента</div>
+                        </div>
+						
+						
+                        <p>Ранее был осуществлён приход. В данный момент на складе 12 штук фрезы диаметром 20. Выдадим её наладчику. Нажимаем <strong>«Выдать»</strong>, выбираем, кому — Операторов Виктор Павлович. Указываем место — например, станок такой-то. При желании указываем номер детали и комментарий. Указываем количество инструмента, которое выдаём — четыре штуки. Нажимаем «Выдать».</p>
+
+                        <p>Видим, что на складе осталось 8 штук, выдано 4 штуки. Переходим на вкладку <strong>«Выдано»</strong> — видим только что выданный инструмент.</p>
+
+						<h3>3. Возврат на склад, направление в переточку, списание в лом</h3>
+						<p>Наладчик поработал и возвращает инструмент. Возможны три варианта развития событий: если с ним всё в порядке — вернуть на склад; если затупился — направить в переточку; если сломался — списать в лом.</p>
+
+                        <div class="article-image-block article-image-right">
+                            <img src="../images/vydacha-vozvrat-peretochka-spisanie-instrumenta_2.png" alt="Форма выдачи инструмента в DBTools" class="zoomable">
+                            <div class="caption">Форма выдачи инструмента</div>
+                        </div>	
+						
+						<h3>4. Возврат из переточки</h3>
+						<p>Инструмент находился в переточке на стороне — необходимо оформить его возврат. Ситуация может быть разной: если с инструментом всё хорошо — возвращаем его на склад; если на стороне его сломали — списываем в лом.</p>
+
+						<h3>5. Настройка отображения в интерфейсе</h3>
+						<p>Если вы хотите видеть больше информации, это можно настроить. Переходите в <strong>Настройки → Интерфейс → вкладка «Склад»</strong>. Здесь можно проставить, что хотите видеть: количество новых инструментов, количество инструментов в переточке, количество списанных.</p>
+						<p>Нужно перезагрузить программу.</p>
+
+						<h3>6. Учёт нового инструмента</h3>
+						<p>Если вам принципиально видеть, сколько нового инструмента на складе, а сколько — б/у, ставите галочку в настройках: <strong>«Вести учёт нового инструмента»</strong>.</p>
+
+                        <div class="article-nav">
+                            <a href="../resheniya.html" class="back-link"><i class="fas fa-arrow-left"></i> Все решения</a>
+                            <a href="zayavka-na-zakupku-instrumenta.html" class="next-link">Следующая статья <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><span></span><span></span><span></span></div>
+                    <div>DBTools</div>
+                </div>
+                <p>Система учета инструмента</p>
+            </div>
+            <div class="footer-center">
+                <p>Организуйте. Отслеживайте. Оптимизируйте.</p>
+                <p>Программа учета инструмента для металлообработки.</p>
+            </div>
+            <div class="footer-social">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="https://vkvideo.ru/playlist/-234521620_3" target="_blank" title="VKontakte">VK</a>
+                    <a href="https://rutube.ru/plst/1934109" target="_blank" title="Rutube">RT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025–2027 DBTools. Версия 3.5
+        </div>
+    </div>
+</footer>
+
+<!-- ==================== LIGHTBOX ==================== -->
+<dialog class="lightbox" id="lightbox">
+    <img src="" alt="" id="lightbox-img">
+</dialog>
+
+<!-- ==================== JS ==================== -->
+<script>
+    // ===== Lightbox =====
+    (function() {
+        const dialog = document.getElementById('lightbox');
+        const dialogImg = document.getElementById('lightbox-img');
+
+        document.querySelectorAll('.zoomable').forEach(img => {
+            img.addEventListener('click', function() {
+                dialogImg.src = this.src;
+                dialogImg.alt = this.alt;
+                dialog.showModal();
+            });
+        });
+
+        dialog.addEventListener('click', function(e) {
+            if (e.target === dialog || e.target === dialogImg) {
+                dialog.close();
+            }
+        });
+    })();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работа со сканерами и QR-код инструмента в DBTools | DBTools</title>
+    <meta name="description" content="Пошаговая инструкция: как включить сканеры в DBTools, создать QR-код инструмента на основе артикула, отсканировать код с коробки или картинки и найти инструмент по коду. Три типа кодов: QR, DataMatrix, Code128.">
+    <meta name="keywords" content="работа со сканерами DBTools, QR-код инструмента, сканер штрихкодов, веб-камера, мобильный сканер, поиск по QR-коду, эмуляция COM-порта, DataMatrix, Code128">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Работа со сканерами и QR-код инструмента в DBTools",
+        "description": "Пошаговая инструкция: как включить сканеры в DBTools, создать QR-код инструмента на основе артикула, отсканировать код с коробки или картинки и найти инструмент по коду. Три типа кодов: QR, DataMatrix, Code128.",
+        "author": {"@type": "Organization", "name": "DBTools", "url": "https://dbtools.ru"},
+        "publisher": {"@type": "Organization", "name": "DBTools", "logo": {"@type": "ImageObject", "url": "https://dbtools.ru/images/favicon.png"}},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://dbtools.ru/resheniya/rabota-so-skanerami-i-qr-kod-instrumenta.html"}
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Яндекс.Метрика -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105734714', 'ym');
+        ym(105734714, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/105734714" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../index.html" class="logo">
+            <div class="logo-icon"><span></span><span></span><span></span></div>
+            <div class="logo-text">DB<span>Tools</span></div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="../index.html" data-en="Home">Главная</a></li>
+                <li><a href="../services.html" data-en="Postprocessors">Постпроцессоры</a></li>
+                <li><a href="../resheniya.html" class="active" data-en="Solutions">Решения</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="lang-switch">
+                <a href="#" class="active" data-lang="ru">RU</a>
+                <a href="#" data-lang="en">EN</a>
+            </div>
+            <div class="header-slogan">Tools. Inventory. Productivity.</div>
+        </div>
+    </div>
+</header>
+
+<main class="blog-page">
+    <section class="blog-content">
+        <div class="container">
+
+            <article class="blog-article" id="article27">
+                <div class="article-header">
+                    <h2><i class="fas fa-qrcode"></i> Работа со сканерами и QR-код инструмента в DBTools</h2>
+                    <div class="article-meta">Инструкция | QR-коды | Сканеры и поиск</div>
+                </div>
+                <div class="article-body">
+                    <div class="article-full">
+                        <p>Инструмент в каталоге, остатки на складе, заявки на закупку сформированы. Теперь о том, как ускорить работу с помощью QR-кодов и сканеров. В этой инструкции — как включить сканеры, создать QR-код инструмента, отсканировать код с коробки или картинки и найти инструмент по коду.</p>
+
+                        <h3>1. Включение сканеров</h3>
+
+                        <div class="article-image-block article-image-right">
+                            <img src="../images/rabota-so-skanerami-i-qr-kod-instrumenta_1.png" alt="Настройки сканеров в DBTools" class="zoomable">
+                            <div class="caption">Настройки сканеров: ручной, мобильный, веб-камера</div>
+                        </div>
+
+                        <p>По умолчанию работа со сканерами отключена. Чтобы её включить, перейдите в <strong>Настройки → вкладка «Сканеры»</strong> и поставьте галочки:</p>
+                        <ul>
+                            <li>«Активировать ручной сканер».</li>
+                            <li>«Активировать мобильный сканер».</li>
+                            <li>«Активировать веб-камеру».</li>
+                        </ul>
+                        <p>Если у вас несколько камер — например, встроенная камера ноутбука и внешняя USB, можно выбрать, с какой работать.</p>
+
+                        <h3>2. Создание QR-кода инструмента</h3>
+                        <p>Для того чтобы добавить QR-код для инструмента, кликаем правой кнопкой мыши и выбираем <strong>«QR-код»</strong>. По умолчанию, даже если никакой QR-код не устанавливался, он устанавливается равным артикулу инструмента или ID в базе данных — зависит от настроек.</p>
+                        <p>Форма работы с QR-кодом имеет ряд кнопок, нажимая на которые можно создать код на основе артикула или ID инструмента, а также отсканировать уже имеющийся код на коробке с помощью ручного сканера, веб-камеры или мобильного телефона.</p>
+
+                        <h3>3. Три типа кодов: QR, DataMatrix, Code128</h3>
+                        <p>Программа DBTools поддерживает сразу три формата создаваемых кодов — <strong>QR-код, DataMatrix и штрихкод Code128</strong>. Программа автоматически создаёт все три типа кодов для каждого инструмента. Вы можете пользоваться любым или всеми тремя одновременно — все они ведут к одному и тому же инструменту.</p>
+                        <ul>
+                            <li><strong>QR-код</strong> — самый распространённый, его поддерживают все сканеры и даже телефоны без дополнительных приложений.</li>
+                            <li><strong>DataMatrix</strong> — считается промышленным стандартом двухмерных кодов.</li>
+                            <li><strong>Code128</strong> — линейный штрихкод, оптимальный для учёта инструмента.</li>
+                        </ul>
+                        <p>Не всегда возможно нанести QR-код, например, на цилиндрический хвостовик фрезы диаметром 6 мм. А вот штрихкод прекрасно может быть нанесён и считан с цилиндрических поверхностей.</p>
+
+                        <h3>4. Сохранение QR-кода</h3>
+                        <p>Чтобы отгравировать QR-код на инструменте или распечатать, нажимаем кнопку <strong>«Сохранить»</strong>.</p>
+
+                        <div class="article-cta">
+                            <p><strong>Хотите попробовать QR-коды и сканеры в DBTools?</strong> Скачайте демо-версию и настройте поиск по коду — по этой инструкции.</p>
+                            <a href="../index.html#download" class="cta-button">Скачать DBTools Demo</a>
+                        </div>
+
+                        <div class="article-nav">
+                            <a href="../resheniya.html" class="back-link"><i class="fas fa-arrow-left"></i> Все решения</a>
+                            <a href="master-nastroyki-filtrov-i-tipov-instrumenta.html" class="next-link">Следующая статья <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><span></span><span></span><span></span></div>
+                    <div>DBTools</div>
+                </div>
+                <p>Система учета инструмента</p>
+            </div>
+            <div class="footer-center">
+                <p>Организуйте. Отслеживайте. Оптимизируйте.</p>
+                <p>Программа учета инструмента для металлообработки.</p>
+            </div>
+            <div class="footer-social">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="https://vkvideo.ru/playlist/-234521620_3" target="_blank" title="VKontakte">VK</a>
+                    <a href="https://rutube.ru/plst/1934109" target="_blank" title="Rutube">RT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025–2027 DBTools. Версия 3.5
+        </div>
+    </div>
+</footer>
+
+<!-- ==================== LIGHTBOX ==================== -->
+<dialog class="lightbox" id="lightbox">
+    <img src="" alt="" id="lightbox-img">
+</dialog>
+
+<!-- ==================== JS ==================== -->
+<script>
+    // ===== Lightbox =====
+    (function() {
+        const dialog = document.getElementById('lightbox');
+        const dialogImg = document.getElementById('lightbox-img');
+
+        document.querySelectorAll('.zoomable').forEach(img => {
+            img.addEventListener('click', function() {
+                dialogImg.src = this.src;
+                dialogImg.alt = this.alt;
+                dialog.showModal();
+            });
+        });
+
+        dialog.addEventListener('click', function(e) {
+            if (e.target === dialog || e.target === dialogImg) {
+                dialog.close();
+            }
+        });
+    })();
+</script>
+
+</body>
+</html>

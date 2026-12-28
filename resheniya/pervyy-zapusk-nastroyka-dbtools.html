@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Первый запуск DBTools: настройка программы и создание первого пользователя | DBTools</title>
+    <meta name="description" content="Пошаговая инструкция по первому запуску DBTools: распаковка архива, настройка пути к базе данных, основные параметры, создание кладовщика и вход в программу.">
+    <meta name="keywords" content="первый запуск DBTools, настройка программы учета инструмента, база данных DBTools, создание пользователя, кладовщик, администратор, инструкция">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Первый запуск DBTools: настройка программы и создание первого пользователя",
+        "description": "Пошаговая инструкция по первому запуску DBTools: распаковка архива, настройка пути к базе данных, основные параметры, создание кладовщика и вход в программу.",
+        "author": {"@type": "Organization", "name": "DBTools", "url": "https://dbtools.ru"},
+        "publisher": {"@type": "Organization", "name": "DBTools", "logo": {"@type": "ImageObject", "url": "https://dbtools.ru/images/favicon.png"}},
+        "mainEntityOfPage": {"@type": "WebPage", "@id": "https://dbtools.ru/resheniya/pervyy-zapusk-nastroyka-dbtools.html"}
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Яндекс.Метрика -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105734714', 'ym');
+        ym(105734714, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/105734714" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="../index.html" class="logo">
+            <div class="logo-icon"><span></span><span></span><span></span></div>
+            <div class="logo-text">DB<span>Tools</span></div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="../index.html" data-en="Home">Главная</a></li>
+                <li><a href="../services.html" data-en="Postprocessors">Постпроцессоры</a></li>
+                <li><a href="../resheniya.html" class="active" data-en="Solutions">Решения</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <div class="lang-switch">
+                <a href="#" class="active" data-lang="ru">RU</a>
+                <a href="#" data-lang="en">EN</a>
+            </div>
+            <div class="header-slogan">Tools. Inventory. Productivity.</div>
+        </div>
+    </div>
+</header>
+
+<main class="blog-page">
+    <section class="blog-content">
+        <div class="container">
+
+            <article class="blog-article" id="article15">
+                <div class="article-header">
+                    <h2><i class="fas fa-rocket"></i> Первый запуск DBTools: настройка программы и создание первого пользователя</h2>
+                    <div class="article-meta">Инструкция | Первый запуск | Настройка</div>
+                </div>
+                <div class="article-body">
+                    <div class="article-full">
+                        <p>Итак, вы получили архив с программой DBTools. С чего начать? В этой инструкции — пошаговый первый запуск: распаковка, настройка пути к базе данных, основные параметры и создание первого пользователя-кладовщика. Всё просто, но несколько моментов лучше сделать сразу правильно.</p>
+
+                        <h3>1. Распаковка архива</h3>
+                        <p>Разархивируйте архив в отдельную папку. Программа не требует установки — запускается просто по экзешнику. В составе архива вы найдёте файлы:</p>
+                        <ul>
+                            <li><strong>DBTools.exe</strong> — сама программа.</li>
+                            <li><strong>DBTScan.apk</strong> — программа для сканера на телефоне под Android.</li>
+                            <li><strong>dbtools.mdb</strong> — база данных программы.</li>
+							<li><strong>dbtools_ru.mdb</strong> — та же база данных программы русская локализация.</li>
+							<li><strong>dbtools_en.mdb</strong> — та же база данных программы английская локализация.</li>							
+                            <li><strong>ReadMe.pdf</strong> — инструкция. Ознакомьтесь с ней перед первым запуском.</li>
+                        </ul>
+
+                        <div class="article-image-block article-image-right">
+                            <img src="../images/pervyy-zapusk-nastroyka-dbtools_1.png" alt="Настройки DBTools" class="zoomable">
+                            <div class="caption">Настройки DBTools: путь к базе, сжатие, резервные копии</div>
+                        </div>
+
+                        <p>Программа не требует установки — просто запустите файл <strong>DBTools.exe</strong>. Программа разрабатывается в операционной системе Windows 7. Если у вас Windows 8 или выше, не размещайте папку с программой в системных папках, таких как Windows, Program Files, Рабочий стол! Внешний вид программы в Windows 8 и выше будет отличатся от представленных на скриншотах.</p>
+
+                        <h3>2. Путь к базе данных</h3>
+                        <p>Если файл базы данных находится рядом с экзешником, настраивать путь к нему нет необходимости — программа найдёт его сама. Если же база данных находится, например, на сервере, нужно ткнуть в <strong>Настройки → Файл базы данных</strong> и указать альтернативный путь к вашему файлу.</p>
+
+                        <h3>3. Первый вход</h3>
+                        <p>Для первого входа используйте логин и пароль администратора. По умолчанию это <strong>админ / админ</strong>. При необходимости пароль администратора можно изменить.</p>
+
+                        <h3>4. Основные настройки программы</h3>
+                        <p>Дальше вам необходимо выполнить основные настройки. Переходим в <strong>Настройки</strong>.</p>
+                        <p>Как я и говорил, если необходимо — указываете альтернативный путь к файлу базы данных. Также указываете интервал сжатия базы данных: через какое количество дней производить сжатие. Можно указать количество хранимых резервных копий.</p>
+
+                        <div class="article-image-block article-image-left">
+                            <img src="../images/pervyy-zapusk-nastroyka-dbtools_2.png" alt="Интерфейс, детализация учета" class="zoomable">
+                            <div class="caption">Настройки DBTools: интерфейс, детализация учета</div>
+                        </div>
+						
+                        <div class="article-image-block article-image-left">
+                            <img src="../images/pervyy-zapusk-nastroyka-dbtools_3.png" alt="Создание пользователя в DBTools" class="zoomable">
+                            <div class="caption">Создание первого пользователя — кладовщика</div>
+                        </div>						
+
+                        <p>Следующая вкладка — <strong>Интерфейс</strong>. Здесь несколько важных галочек:</p>
+                        <ul>
+                            <li>Если вы будете вести учёт партий поставки — поставьте соответствующую галочку.</li>
+                            <li>Если вы будете отдельно учитывать количество нового инструмента в остатках — поставьте галочку.</li>
+                            <li>Если вы осуществляете переточку инструмента в сторонней организации или на отдельном заточном участке — можно поставить галочку «Вести учёт инструмента в Переточке».</li>
+                        </ul>
+
+                        <h3>5. Создание первого пользователя — кладовщика</h3>
+                        <p>После основных настроек нужно создать первого пользователя — это кладовщик. Добавляете пользователя, пишете, например: <strong>Кладовщиков Александр Викторович</strong>, табельный номер, должность — кладовщик, место работы - инструментальная кладовая.</p>
+                        <p>Есть три статуса:</p>
+                        <ul>
+                            <li><strong>Оператор</strong> — с наименьшим доступом к базе данных.</li>
+                            <li><strong>Технолог</strong> — побольше, но не может выдавать инструмент</li>
+                            <li><strong>Кладовщик</strong> — максимальный доступ.</li>
+                        </ul>
+                        <p>Создаём кладовщика, устанавливаем ему логин и пароль. Нажимаем «Добавить».</p>
+
+                        <p>Итак, мы создали первого сотрудника. Это кладовщик. Кладовщик имеет возможность добавлять инструмент, добавлять новых сотрудников — в общем, имеет практически полный доступ к программе.</p>
+
+                        <h3>6. Авторизация под кладовщиком</h3>
+                        <p>Нажмите на пункт главного меню «Авторизоваться» и войдите под логином и паролем кладовщика, которого вы только что создали. Всё готово. Вы можете добавлять новых сотрудников, инструмент, создавать новые типы инструментов и фильтры поиска, фиксировать приход инструмента на склад, выдавать и списывать инструмент, а также формировать ведомости на закупку инструмента исходя из складских остатков, редактировать QR-коды инструмента, экспортировать данные, добавлять детали, добавлять новых сотрудников — одним словом вести полный учёт инструмента и всего того что с этим связано.</p>
+
+                        <div class="article-nav">
+                            <a href="../resheniya.html" class="back-link"><i class="fas fa-arrow-left"></i> Все решения</a>
+                            <a href="dobavlenie-i-redaktirovanie-instrumenta.html" class="next-link">Следующая статья <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><span></span><span></span><span></span></div>
+                    <div>DBTools</div>
+                </div>
+                <p>Система учета инструмента</p>
+            </div>
+            <div class="footer-center">
+                <p>Организуйте. Отслеживайте. Оптимизируйте.</p>
+                <p>Программа учета инструмента для металлообработки.</p>
+            </div>
+            <div class="footer-social">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="https://vkvideo.ru/playlist/-234521620_3" target="_blank" title="VKontakte">VK</a>
+                    <a href="https://rutube.ru/plst/1934109" target="_blank" title="Rutube">RT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2025–2027 DBTools. Версия 3.5
+        </div>
+    </div>
+</footer>
+
+<!-- ==================== LIGHTBOX ==================== -->
+<dialog class="lightbox" id="lightbox">
+    <img src="" alt="" id="lightbox-img">
+</dialog>
+
+<!-- ==================== JS ==================== -->
+<script>
+    // ===== Lightbox =====
+    (function() {
+        const dialog = document.getElementById('lightbox');
+        const dialogImg = document.getElementById('lightbox-img');
+
+        document.querySelectorAll('.zoomable').forEach(img => {
+            img.addEventListener('click', function() {
+                dialogImg.src = this.src;
+                dialogImg.alt = this.alt;
+                dialog.showModal();
+            });
+        });
+
+        dialog.addEventListener('click', function(e) {
+            if (e.target === dialog || e.target === dialogImg) {
+                dialog.close();
+            }
+        });
+    })();
+</script>
+
+</body>
+</html>
